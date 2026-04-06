@@ -1,0 +1,50 @@
+.hero {
+  height: 100vh;
+  background: url("/src/assets/images/img1.jpg") no-repeat center/cover;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  // Dark overlay
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+  }
+
+  .container {
+    position: relative;
+    z-index: 2;
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    font-size: 3.5rem;
+    font-weight: bold;
+    transition: 0.3s ease;
+    cursor: pointer;
+
+  &:hover {
+    transform: scale(1.1);
+    color: #ff3c00;
+    letter-spacing: 2px;
+  }
+  }
+
+  p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+     transition: 0.3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+    color: #ff3c00;
+  }
+  }
+}
+
+
