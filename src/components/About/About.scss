@@ -1,0 +1,34 @@
+.about {
+  background: #111;
+
+  img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  h2 {
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+
+  p {
+    color: #ccc;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin-bottom: 10px;
+    }
+  }
+
+  button {
+    transition: 0.3s;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+}
